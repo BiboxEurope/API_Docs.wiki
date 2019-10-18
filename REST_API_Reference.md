@@ -33,8 +33,8 @@
 # 币币交易
 ## 市场行情(不需要apikey)
 ### 网络测试
-* GET https://api.bibox.com/v1/api?cmd=ping
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=ping
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -67,8 +67,8 @@ POST请求方法：ping
 ```
 
 ### 查询交易对
-* GET https://api.bibox.com/v1/api?cmd=pairList
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=pairList
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -112,8 +112,8 @@ POST请求方法：api/pairList
 ```
 
 ### 查询k线
-* GET https://api.bibox.com/v1/api?cmd=kline&pair=BIX_BTC&period=1min&size=10
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=kline&pair=BIX_BTC&period=1min&size=10
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -186,8 +186,8 @@ POST请求方法：api/kline
 ```
 
 ### 查询全币种市场行情
-* GET https://api.bibox.com/v1/api?cmd=marketAll
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=marketAll
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -273,8 +273,8 @@ POST请求方法：api/marketAll
 ```
 
 ### 查询单币种市场行情
-* GET https://api.bibox.com/v1/api?cmd=market&pair=BIX_BTC
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=market&pair=BIX_BTC
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -346,8 +346,8 @@ POST请求方法：api/market
 ```
 
 ### 查询市场深度
-* GET https://api.bibox.com/v1/api?cmd=depth&pair=BIX_BTC&size=10
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=depth&pair=BIX_BTC&size=10
+* POST https://api.bibox.cc/v1/api
 
 
 请求参数
@@ -424,8 +424,8 @@ POST请求方法：api/depth
 
 
 ### 查询成交记录
-* GET https://api.bibox.com/v1/api?cmd=deals&pair=BIX_BTC&size=10
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=deals&pair=BIX_BTC&size=10
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -492,8 +492,8 @@ POST请求方法：api/deals
 ```
 
 ### 查询市场ticker
-* GET https://api.bibox.com/v1/api?cmd=ticker&pair=BIX_BTC
-* POST https://api.bibox.com/v1/api
+* GET https://api.bibox.cc/v1/api?cmd=ticker&pair=BIX_BTC
+* POST https://api.bibox.cc/v1/api
 
 请求参数
 
@@ -556,7 +556,7 @@ POST请求方法：api/ticker
 ```
 
 ### 下单限制信息
-* GET https://api.bibox.com/v1/orderpending?cmd=tradeLimit
+* GET https://api.bibox.cc/v1/orderpending?cmd=tradeLimit
 
 请求参数
 
@@ -591,7 +591,7 @@ POST请求方法：api/ticker
 
 ## 用户资产信息(需要apikey)
 ### 币币账户资产
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 请求参数
 
@@ -703,7 +703,7 @@ POST请求方法 transfer/assets
 ```
 
 ### 充值
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -740,7 +740,7 @@ POST请求方法：transfer/transferIn
 ```
 
 ### 提现
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -789,7 +789,7 @@ POST请求方法：transfer/transferOut
 ```
 
 ### 查询充值记录
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -872,7 +872,7 @@ POST请求方法：transfer/transferInList
 ```
 
 ### 查询提现记录
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -958,7 +958,7 @@ POST请求方法：transfer/transferOutList
 ```
 
 ### 获取币种配置
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -1030,7 +1030,7 @@ POST请求方法：transfer/coinConfig
 ```
 
 ### 查询某一条提现记录
-POST https://api.bibox.com/v1/transfer
+POST https://api.bibox.cc/v1/transfer
 
 
 请求参数
@@ -1084,7 +1084,7 @@ POST请求方法：transfer/withdrawInfo
 
 ## 交易(需要apikey)
 ### 下单
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 
 请求参数
@@ -1135,7 +1135,7 @@ POST请求方法：orderpending/trade
 
 
 ### 撤单
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
@@ -1173,7 +1173,7 @@ POST请求方法：orderpending/cancelTrade
 ```
 
 ### 当前委托
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
@@ -1262,7 +1262,7 @@ POST请求方法：orderpending/orderPendingList
 ```
 
 ### 历史委托
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
@@ -1356,7 +1356,7 @@ POST请求方法：orderpending/pendingHistoryList
 
 
 ### 成交记录
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
@@ -1433,7 +1433,7 @@ POST请求方法：orderpending/orderDetail
 ```
 
 ### 委托单详情
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
@@ -1502,7 +1502,7 @@ POST请求方法：orderpending/order
 ```
 
 ### 成交明细
-POST https://api.bibox.com/v1/orderpending
+POST https://api.bibox.cc/v1/orderpending
 
 请求参数
 
