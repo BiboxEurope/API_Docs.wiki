@@ -3,7 +3,7 @@
 Bibox为用户提供了一套全新的API，可以帮用户快速接入Bibox的交易系统，实现程序化交易。
 
 ### API请求路径
-https://api.bibox.com
+https://api.bibox.cc
 
 通过API可以实现以下功能：
 

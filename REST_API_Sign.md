@@ -4,13 +4,13 @@
 限速策略：对于同一个apikey，api请求限速30次/5秒；对于同一个ip，当一次api请求cmd个数超过15个时，会限速1次/1秒，cmd个数不超过15个不做限速。
 
 ### 申请apikey
-* 登陆 https://www.bibox.com/
+* 登陆 https://www.bibox.cc/
 * 账户信息 -> API
 * 根据提示生成 apikey 和 secret，请秘密保存
 
 ### 设置apikey操作权限
 
-* 登陆 https://www.bibox.com/
+* 登陆 https://www.bibox.cc/
 * 账户信息 -> API -> 编辑
 * 设置 apikey 权限
 

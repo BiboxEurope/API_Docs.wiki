@@ -1,1 +1,1 @@
-[Home](https://github.com/Biboxcom/API_Docs/wiki/Home)
+[Home](https://github.com/BiboxEurope/API_Docs/wiki/Home)
