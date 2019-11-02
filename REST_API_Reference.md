@@ -233,7 +233,7 @@ POST请求方法：api/marketAll
     "result":[
         {
             "id":4,
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "currency_symbol":"BTC",
             "last":"0.00002704",
             "high":"0.00003480",
@@ -290,7 +290,7 @@ POST请求方法：api/market
 {
     "result":{
         "id":4,
-        "coin_symbol":"BIX",            //交易币种
+        "coin_symbol":"ETH",            //交易币种
         "currency_symbol":"BTC",        //定价币种
         "last":"0.00002704",            //24h最新价
         "high":"0.00003480",            //24h最高价
@@ -324,7 +324,7 @@ POST请求方法：api/market
     "result":[
         {
             "id":4,
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "currency_symbol":"BTC",
             "last":"0.00002704",
             "high":"0.00003480",
@@ -580,7 +580,7 @@ POST请求方法：api/ticker
             "USDT":"1",                 //USDT交易区最小下单金额限制为1
             "DAI":"1",                  //DAI交易区最小下单金额限制为1，以此类推
             "GUSD":"1",
-            "BIX":"3",
+            "ETH":"3",
             "BTC":"0.0002",
             "ETH":"0.005"
         }
@@ -635,7 +635,7 @@ POST请求方法 transfer/assets
                 "USDValue":"8945419.86",        //usd估值
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "balance":"712.79411732",
                 "freeze":"0.00000000",
                 "BTCValue":"1100.35043000",     //btc估值
@@ -689,7 +689,7 @@ POST请求方法 transfer/assets
                 "USDValue":"8945419.86",        //usd估值
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "balance":"712.79411732",
                 "freeze":"0.00000000",
                 "BTCValue":"1100.35043000",     //btc估值
@@ -710,7 +710,7 @@ POST https://api.bibox.cc/v1/transfer
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| coin_symbol     | true  | string |  充值币种   |       |  BIX, BTC, ...        |
+| coin_symbol     | true  | string |  充值币种   |       |  ETH, BTC, ...        |
 
 
 POST请求方法：transfer/transferIn
@@ -728,7 +728,7 @@ POST请求方法：transfer/transferIn
 {
     "cmd": "transfer/transferIn"
     "body":{
-        "coin_symbol":"BIX"
+        "coin_symbol":"ETH"
     }
 }
 
@@ -747,7 +747,7 @@ POST https://api.bibox.cc/v1/transfer
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| coin_symbol     | true  | string |  提现币种   |       |  BIX, BTC, ...        |
+| coin_symbol     | true  | string |  提现币种   |       |  ETH, BTC, ...        |
 | amount     | true  | double |  提现数量   |       |  需大于各币种最小提现数量        |
 | totp_code     | false  | integer |  google验证码   |       | 新地址需要,旧地址不需要      |
 | trade_pwd     | false  | string |  资金密码   |       |  新地址需要,旧地址不需要      |
@@ -771,7 +771,7 @@ POST请求方法：transfer/transferOut
 {
     "cmd": "transfer/transferOut"
     "body":{
-        "coin_symbol":"BIX",
+        "coin_symbol":"ETH",
         "amount":1,
         "totp_code":703634,
         "trade_pwd":"12345678",
@@ -797,7 +797,7 @@ POST https://api.bibox.cc/v1/transfer
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
 | filter_type     | false  | integer |  充值记录筛选   |    0   |   0-全部，1-充值进行中，2-充值到账，3-充值失败       |
-| coin_symbol     | false  | string |  充值币种   |       |  BIX, ETH, ...        |
+| coin_symbol     | false  | string |  充值币种   |       |  ETH, ETH, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -819,7 +819,7 @@ POST请求方法：transfer/transferInList
                 "status":2                                 // 充值状态,  1-充值进行中，2-充值到账，3-充值失败
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "to_address":"xxxxxxxxxxxxxxxxxxxxxxxxxx",
                 "amount":"1.00000000",
                 "confirmCount":"15",
@@ -858,7 +858,7 @@ POST请求方法：transfer/transferInList
                 "status":2                                 // 充值状态,  1-充值进行中，2-充值到账，3-充值失败
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "to_address":"xxxxxxxxxxxxxxxxxxxxxxxxxx",
                 "amount":"1.00000000",
                 "confirmCount":"15",
@@ -880,7 +880,7 @@ POST https://api.bibox.cc/v1/transfer
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
 | filter_type     | false  | integer |  提现记录筛选   |       |   -2：审核不通过；-1: 用户撤销；0:待审核; 1:审核通过（待发币）;  2: 发币中； 3：发币完成       |
-| coin_symbol     | false  | string |  提现币种   |       |  BIX, ETH, ...        |
+| coin_symbol     | false  | string |  提现币种   |       |  ETH, ETH, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -903,7 +903,7 @@ POST请求方法：transfer/transferOutList
                 "status":-2                                 // 提现状态,  -2：审核不通过；-1: 用户撤销；0:待审核; 1:审核通过（待发币）;  2: 发币中； 3：发币完成
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "to_address":"xxxxxxxxxxxxxxxxxxxxxxxxxx",
                 "amount":"1.00000000",
                 "fee":"0.00000000",
@@ -943,7 +943,7 @@ POST请求方法：transfer/transferOutList
                 "status":-2                                 // 提现状态,  -2：审核不通过；-1: 用户撤销；0:待审核; 1:审核通过（待发币）;  2: 发币中； 3：发币完成'
             },
             {
-                "coin_symbol":"BIX",
+                "coin_symbol":"ETH",
                 "to_address":"xxxxxxxxxxxxxxxxxxxxxxxxxx",
                 "amount":"1.00000000",
                 "fee":"0.00000000",
@@ -965,7 +965,7 @@ POST https://api.bibox.cc/v1/transfer
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| coin_symbol     | false  | string |  币种   |       | BIX, ETH...  |
+| coin_symbol     | false  | string |  币种   |       | ETH, ETH...  |
 
 POST请求方法：transfer/coinConfig
 
@@ -982,7 +982,7 @@ POST请求方法：transfer/coinConfig
             "withdraw_min":0.005                //最小提现数量
         },
         {
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "original_decimals":18,
             "enable_deposit":0,
             "enable_withdraw":0,
@@ -1016,7 +1016,7 @@ POST请求方法：transfer/coinConfig
             "withdraw_min":0.005                //最小提现数量
         },
         {
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "original_decimals":18,
             "enable_deposit":0,
             "enable_withdraw":0,
@@ -1116,7 +1116,7 @@ POST请求方法：orderpending/trade
     "cmd": "orderpending/trade",
     "index": 12345,                  //随机数，批量时唯一标识某个cmd
     "body": {
-        "pair": "ETH_BTC",           //交易对, ETH_BTC, BIX_ETH, ...
+        "pair": "ETH_BTC",           //交易对, ETH_BTC, ETH_ETH, ...
         "account_type": 0,           //账户类型，0-币币账户
         "order_type": 2,             //交易类型，2-限价单
         "order_side": 1,             //交易方向，1-买，2-卖
@@ -1182,7 +1182,7 @@ POST https://api.bibox.cc/v1/orderpending
 | pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
 | currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
@@ -1271,7 +1271,7 @@ POST https://api.bibox.cc/v1/orderpending
 | pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
 | currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
 | hide_cancel     | false  | integer |  隐藏已撤销订单   |       |  0-不隐藏，1-隐藏    |
 | page     | true  | integer |  第几页   |       |  从1开始    |
@@ -1386,7 +1386,7 @@ POST请求方法：orderpending/orderDetail
                 "amount":"497.6722",          //成交数量
                 "money":"0.00588746",         //成交额
                 "fee":"0.00000000",           //手续费
-                "pay_bix":0,                  //bix抵扣 0 未开启 1 开启
+                "pay_ETH":0,                  //ETH抵扣 0 未开启 1 开启
                 "fee_symbol":"ETH",           //手续费币种
                 "relay_id":"11221615825364891" //关联订单id
             }
@@ -1422,7 +1422,7 @@ POST请求方法：orderpending/orderDetail
                 "amount":"497.6722",          //成交数量
                 "money":"0.00588746",         //成交额
                 "fee":"0.00000000",           //手续费
-                "pay_bix":0,                  //bix抵扣 0 未开启 1 开启
+                "pay_ETH":0,                  //ETH抵扣 0 未开启 1 开启
                 "fee_symbol":"ETH",           //手续费币种
                 "relay_id":"11221615825364891", //关联订单id
             }
@@ -1511,7 +1511,7 @@ POST https://api.bibox.cc/v1/orderpending
 | pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
 | currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
