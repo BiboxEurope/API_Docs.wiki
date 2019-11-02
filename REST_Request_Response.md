@@ -37,14 +37,14 @@ Bibox REST API参数规范，支持批量请求，请务必认真阅读。
         {
             "cmd": "api/ticker", // 请求ticker
             "body": {
-                "pair": "BIX_BTC"
+                "pair": "ETH_BTC"
             }
         },
         
         {
             "cmd": "api/depth", // 请求深度
             "body": {
-                "pair": "BIX_BTC",
+                "pair": "ETH_BTC",
                 "size": 10,
             }
         }
