@@ -3,7 +3,7 @@
 
 ### 1. 访问地址
 
-- Bibox行情请求地址：wss://push.bibox.com/
+- Bibox欧洲站行情请求地址：wss://push.bibox.cc/
 
 限速策略：为提高数据并发处理性能，一个Websocket连接允许最多20个channel订阅，如果您有大量订阅的需求，可以创建多个Websocket连接。
 
