@@ -83,7 +83,7 @@ POST请求方法：api/pairList
     "result":[
         {
             "id":1,// 交易对id
-            "pair":"BIX_BTC" //交易对symbol
+            "pair":"ETH_BTC" //交易对symbol
         },
         {
             "id":2,
@@ -104,7 +104,7 @@ POST请求方法：api/pairList
 // Response
 {
     "result":[
-        {"id":1,"pair":"BIX_BTC"},
+        {"id":1,"pair":"ETH_BTC"},
         {"id":2,"pair":"ETH_BTC"}
     ],
     "cmd":"api/pairList"
@@ -112,7 +112,7 @@ POST请求方法：api/pairList
 ```
 
 ### 查询k线
-* GET https://api.bibox.cc/v1/api?cmd=kline&pair=BIX_BTC&period=1min&size=10
+* GET https://api.bibox.cc/v1/api?cmd=kline&pair=ETH_BTC&period=1min&size=10
 * POST https://api.bibox.cc/v1/api
 
 请求参数
@@ -155,7 +155,7 @@ POST请求方法：api/kline
 {
     "cmd": "api/kline"
     "body": {
-        "pair": "BIX_BTC",
+        "pair": "ETH_BTC",
         "period": "1min",
         "size": 10
     }
@@ -273,14 +273,14 @@ POST请求方法：api/marketAll
 ```
 
 ### 查询单币种市场行情
-* GET https://api.bibox.cc/v1/api?cmd=market&pair=BIX_BTC
+* GET https://api.bibox.cc/v1/api?cmd=market&pair=ETH_BTC
 * POST https://api.bibox.cc/v1/api
 
 请求参数
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | BIX_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
 
 
 POST请求方法：api/market
@@ -315,7 +315,7 @@ POST请求方法：api/market
 {
     "cmd": "api/market"
     "body": {
-        "pair": "BIX_BTC"
+        "pair": "ETH_BTC"
     }
 }
 
@@ -346,7 +346,7 @@ POST请求方法：api/market
 ```
 
 ### 查询市场深度
-* GET https://api.bibox.cc/v1/api?cmd=depth&pair=BIX_BTC&size=10
+* GET https://api.bibox.cc/v1/api?cmd=depth&pair=ETH_BTC&size=10
 * POST https://api.bibox.cc/v1/api
 
 
@@ -354,7 +354,7 @@ POST请求方法：api/market
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | BIX_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
 | size     | false  | integer | 数量   |   200    | 1-200 |
 
 
@@ -364,7 +364,7 @@ POST请求方法：api/depth
 ```
 {
     "result":{
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "update_time":1510983122681,
         "asks":[                            //卖方深度
             {
@@ -392,14 +392,14 @@ POST请求方法：api/depth
 {
     "cmd": "api/depth"
     "body": {
-        "pair": "BIX_BTC"
+        "pair": "ETH_BTC"
     }
 }
 
 // Response
 {
     "result":{
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "update_time":1510983122681,
         "asks":[                            //卖方深度
             {
@@ -424,14 +424,14 @@ POST请求方法：api/depth
 
 
 ### 查询成交记录
-* GET https://api.bibox.cc/v1/api?cmd=deals&pair=BIX_BTC&size=10
+* GET https://api.bibox.cc/v1/api?cmd=deals&pair=ETH_BTC&size=10
 * POST https://api.bibox.cc/v1/api
 
 请求参数
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | BIX_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
 | size     | false  | integer | 数量   |   200    | 1-200 |
 
 
@@ -492,14 +492,14 @@ POST请求方法：api/deals
 ```
 
 ### 查询市场ticker
-* GET https://api.bibox.cc/v1/api?cmd=ticker&pair=BIX_BTC
+* GET https://api.bibox.cc/v1/api?cmd=ticker&pair=ETH_BTC
 * POST https://api.bibox.cc/v1/api
 
 请求参数
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | BIX_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
 
 POST请求方法：api/ticker
 
@@ -507,7 +507,7 @@ POST请求方法：api/ticker
 ```
 {
     "result":{
-        "pair":"BIX_BTC",           //交易对
+        "pair":"ETH_BTC",           //交易对
         "buy":"0.00582132",         //最新买一价
         "buy_amount":"1",           //买一量
         "high":"0.00778847",        //24h最高价
@@ -530,14 +530,14 @@ POST请求方法：api/ticker
 {
     "cmd": "api/ticker"
     "body": {
-        "pair": "BIX_BTC"
+        "pair": "ETH_BTC"
     }
 }
 
 // Response
 {
     "result":{
-        "pair":"BIX_BTC",           //交易对
+        "pair":"ETH_BTC",           //交易对
         "buy":"0.00582132",         //最新买一价
         "buy_amount":"1",           //买一量
         "high":"0.00778847",        //24h最高价
@@ -1091,7 +1091,7 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string |  交易对   |       |   BIX_BTC, ETH_BTC, ...       |
+| pair     | true  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_type     | true  | integer |  交易类型   |       |  2-限价单        |
 | order_side     | true  | integer |  交易方向   |       |  1-买，2-卖        |
@@ -1116,7 +1116,7 @@ POST请求方法：orderpending/trade
     "cmd": "orderpending/trade",
     "index": 12345,                  //随机数，批量时唯一标识某个cmd
     "body": {
-        "pair": "BIX_BTC",           //交易对, BIX_BTC, BIX_ETH, ...
+        "pair": "ETH_BTC",           //交易对, ETH_BTC, BIX_ETH, ...
         "account_type": 0,           //账户类型，0-币币账户
         "order_type": 2,             //交易类型，2-限价单
         "order_side": 1,             //交易方向，1-买，2-卖
@@ -1179,7 +1179,7 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   BIX_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
 | coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
@@ -1268,7 +1268,7 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   BIX_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
 | coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
@@ -1508,7 +1508,7 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   BIX_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
 | coin_symbol     | false  | string |  交易币种   |       |  BIX, EOS, ...        |
