@@ -201,7 +201,7 @@ POST请求方法：api/marketAll
 {
     "result":{
         "id":4,
-        "coin_symbol":"BIX",            //交易币种
+        "coin_symbol":"ETH",            //交易币种
         "currency_symbol":"BTC",        //定价币种
         "last":"0.00002704",            //24h最新价
         "high":"0.00003480",            //24h最高价
