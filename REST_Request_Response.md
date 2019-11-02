@@ -13,7 +13,7 @@ Bibox REST API参数规范，支持批量请求，请务必认真阅读。
             "cmd": "orderpending/trade", // 下单
             "index": 1234567,
             "body": {
-                "pair": "BIX_BTC",
+                "pair": "ETH_BTC",
                 ... //其他参数
             }
         },
@@ -73,7 +73,7 @@ sign: 使用系统分配给您的 api secret 签名(格式化后的)cmds的结�
             "result":[
                 {
                     "id":1,
-                    "pair":"BIX_BTC"
+                    "pair":"ETH_BTC"
                 },
                 {
                     "id":2,
@@ -118,7 +118,7 @@ msg: 错误描述
             "result":[
                 {
                     "id":1,
-                    "pair":"BIX_BTC"
+                    "pair":"ETH_BTC"
                 },
                 {
                     "id":2,
