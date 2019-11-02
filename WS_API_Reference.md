@@ -23,7 +23,7 @@
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| pair       | true  | string | 交易对                |       | BIX_BTC, BIX_ETH, BTC_USDT, ETH_USDT......|
+| pair       | true  | string | 交易对                |       | ETH_BTC, BTC_GBP, BTC_EUR, ETH_EUR......|
 | period       | true  | string | K线周期          |       | 1min, 5min, 15min, 30min, 1hour, 2hour, 4hour, 6hour, 12hour, day, week |
 
 **正确订阅的例子**
@@ -32,14 +32,14 @@
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min"
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min"
 }
 ```
 
 订阅成功返回数据的例子
 ```
 [{
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "data_type": 0, //订阅成功返回一次全量数据，之后返回增量 
   "data": 
   [
@@ -81,7 +81,7 @@ data 说明
 之后每当 KLine 有更新时，client 会收到数据，例子
 ```json
 [{
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "data_type": 1, 
   "data": 
   [
@@ -113,14 +113,14 @@ data 说明
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_bix_btc_kline_1min"
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min"
 }
 ```
 
 订阅失败返回数据的例子
 ```
 {
-  "channel": "bibox_sub_spot_bix_btc_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "error": 
   {
        "code": "3009",
@@ -159,7 +159,7 @@ data 说明
     [
         {
             "id":1,
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "currency_symbol":"BTC",
             "last":"0.00006604",
             "high":"0.00006712",
@@ -177,7 +177,7 @@ data 说明
         },
         {
             "id":2,
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "currency_symbol":"ETH",
             "last":"0.00190235",
             "high":"0.00192190",
@@ -229,7 +229,7 @@ data 说明
     [
         {
             "id":1,
-            "coin_symbol":"BIX",
+            "coin_symbol":"ETH",
             "currency_symbol":"BTC",
             "last":"0.00006604",
             "high":"0.00006712",
@@ -261,7 +261,7 @@ data 说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| pair       | true  | string | 交易对                |       | BIX_BTC, BIX_ETH, BTC_USDT, ETH_USDT......|
+| pair       | true  | string | 交易对                |       | ETH_BTC, BTC_GBP, BTC_EUR, ETH_EUR......|
 
 
 **请求 Depth 数据的例子**
@@ -270,17 +270,17 @@ data 说明
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_depth"
+  "channel": "bibox_sub_spot_ETH_BTC_depth"
 }
 ```
 
 订阅成功返回数据的例子
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_depth",
+    "channel": "bibox_sub_spot_ETH_BTC_depth",
     "data_type": 0,
     "data": {
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "update_time":1536648343927,
         "asks":[
             {
@@ -321,10 +321,10 @@ data说明
 
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_depth",
+    "channel": "bibox_sub_spot_ETH_BTC_depth",
     "data_type": 1,
     "data": {
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "update_time":1536648343927,
         "asks":[
             {
@@ -363,7 +363,7 @@ data说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| pair       | true  | string | 交易对                |       | BIX_BTC, BIX_ETH, BTC_USDT, ETH_USDT......|
+| pair       | true  | string | 交易对                |       | ETH_BTC, BTC_GBP, BTC_EUR, ETH_EUR......|
 
 
 **请求 Deals 数据的例子**
@@ -372,19 +372,19 @@ data说明
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_deals"
+  "channel": "bibox_sub_spot_ETH_BTC_deals"
 }
 ```
 
 订阅成功返回数据的例子
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_deals",
+    "channel": "bibox_sub_spot_ETH_BTC_deals",
     "data_type": 0,
     "data":[
         {
             "id":71890943,
-            "pair":"BIX_BTC",
+            "pair":"ETH_BTC",
             "price":"0.00006788",
             "amount":"9705.9732",
             "time":1536648308000,
@@ -392,7 +392,7 @@ data说明
         },
         {
             "id":71890942,
-            "pair":"BIX_BTC",
+            "pair":"ETH_BTC",
             "price":"0.00006788",
             "amount":"11914.8712",
             "time":1536648308000,
@@ -418,7 +418,7 @@ data说明
 
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_depth",
+    "channel": "bibox_sub_spot_ETH_BTC_depth",
     "data_type": 1,
     "data":[
         {
@@ -449,7 +449,7 @@ data说明
 
 | 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围                                     |
 | ------------ | ----- | ------ | ----------------- | ----- | ---------------------------------------- |
-| pair       | true  | string | 交易对                |       | BIX_BTC, BIX_ETH, BTC_USDT, ETH_USDT......|
+| pair       | true  | string | 交易对                |       | ETH_BTC, BTC_GBP, BTC_EUR, ETH_EUR......|
 
 
 **请求 Ticker 数据的例子**
@@ -458,17 +458,17 @@ data说明
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_ticker"
+  "channel": "bibox_sub_spot_ETH_BTC_ticker"
 }
 ```
 
 订阅成功返回数据的例子
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_ticker",
+    "channel": "bibox_sub_spot_ETH_BTC_ticker",
     "data_type": 0,
     "data":{
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "last":"0.00006837",
         "last_usd":"0.43",
         "last_cny":"2.96",
@@ -509,10 +509,10 @@ data说明
 
 ```
 [{
-    "channel": "bibox_sub_spot_BIX_BTC_ticker",
+    "channel": "bibox_sub_spot_ETH_BTC_ticker",
     "data_type": 1,
     "data":{
-        "pair":"BIX_BTC",
+        "pair":"ETH_BTC",
         "last":"0.00006837",
         "last_usd":"0.43",
         "last_cny":"2.96",
@@ -644,7 +644,7 @@ data.sign = sign;
      "data":{
          "assets":{                             //资产类型
              "normal":{                         //现货账户资产
-                 "BIX":{
+                 "ETH":{
                      "balance":"497.59601765",  //可用资产
                      "freeze":"0.00000000"      //冻结资产   
                  },
@@ -667,8 +667,8 @@ data.sign = sign;
      "data":{
          "assets":{                                 //资产类型
              "credit":{                             //信用账户资产
-                 "BIX_USDT":{                       //交易对
-                     "BIX":{
+                 "ETH_USDT":{                       //交易对
+                     "ETH":{
                          "balance":"681.74441804",  //可用资产
                          "freeze":"0.00000000"      //冻结资产
                      },
@@ -677,7 +677,7 @@ data.sign = sign;
                          "freeze":"0.00000000"
                      }
                  },
-                 "BTC_USDT":{
+                 "BTC_EUR":{
                      "BTC":{
                          "balance":"100",
                          "freeze":"0.00000000"
@@ -692,7 +692,7 @@ data.sign = sign;
      }
  }]
 ```
-注：信用账户资产以交易对区分，不同交易对下的相同币种（比如BIX_USDT与BTC_USDT的相同币种USDT）互不相关。
+注：信用账户资产以交易对区分，不同交易对下的相同币种（比如ETH_USDT与BTC_EUR的相同币种USDT）互不相关。
 
 委托单
 ```

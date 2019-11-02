@@ -110,7 +110,7 @@ WebSocket Server 会返回：
 | Ticker        | bibox_sub_spot_$pair_ticker       | 市场ticker，返回指定交易对最新价、买一价、卖一价、买一委托量、卖一委托量等信息                               |
 | Deals         | bibox_sub_spot_$pair_deals        | 成交记录，包含成交价格、成交量、成交方向等信息                                     |
 
-* `$pair` 为交易对，**必须大写**，可选值： { BIX_BTC, BIX_ETH, BTC_USDT, ETH_USDT...... }
+* `$pair` 为交易对，**必须大写**，可选值： { ETH_BTC, BTC_GBP, BTC_EUR, ETH_EUR...... }
 
 ### 6. 订阅数据(addChannel)
 
@@ -154,7 +154,7 @@ WebSocket Server 会返回：
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min"
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min"
 }
 ```
 * `"channel"` 的值为 **channel** ，请参考 `"5. channel格式"` 的 **channel 格式**
@@ -162,7 +162,7 @@ WebSocket Server 会返回：
 订阅成功返回数据的例子
 ```
 [{
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "data_type": 0, //订阅成功返回一次全量数据，之后返回增量 
   "data": 
   [
@@ -204,7 +204,7 @@ data 说明
 之后每当 Kline 有更新时，client 会收到数据，例子
 ```
 [{
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "data_type": 1, 
   "data": 
   [
@@ -236,14 +236,14 @@ data 说明
 ```
 {
   "event": "addChannel",
-  "channel": "bibox_sub_spot_bix_btc_kline_1min"
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min"
 }
 ```
 
 订阅失败返回数据的例子
 ```
 {
-  "channel": "bibox_sub_spot_bix_btc_kline_1min",
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min",
   "error": 
   {
        "code": "3009",
@@ -271,6 +271,6 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 ```
 {
   "event": "removeChannel",
-  "channel": "bibox_sub_spot_BIX_BTC_kline_1min"
+  "channel": "bibox_sub_spot_ETH_BTC_kline_1min"
 }
 ```
