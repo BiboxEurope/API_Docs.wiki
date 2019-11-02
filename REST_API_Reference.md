@@ -105,7 +105,7 @@ POST请求方法：api/pairList
 {
     "result":[
         {"id":1,"pair":"ETH_BTC"},
-        {"id":2,"pair":"ETH_BTC"}
+        {"id":2,"pair":"BTC_EUR"}
     ],
     "cmd":"api/pairList"
 }
@@ -119,7 +119,7 @@ POST请求方法：api/pairList
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, BTC_EUR, ... |
 | period     | true  | string | k线周期    |       | '1min', '3min', '5min', '15min', '30min', '1hour', '2hour', '4hour', '6hour', '12hour', 'day', 'week' |
 | size     | false  | integer | 数量   |   1000    | 1-1000 |
 
@@ -280,7 +280,7 @@ POST请求方法：api/marketAll
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, BTC_EUR, ... |
 
 
 POST请求方法：api/market
@@ -354,7 +354,7 @@ POST请求方法：api/market
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, BTC_EUR, ... |
 | size     | false  | integer | 数量   |   200    | 1-200 |
 
 
@@ -431,7 +431,7 @@ POST请求方法：api/depth
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, BTC_EUR, ... |
 | size     | false  | integer | 数量   |   200    | 1-200 |
 
 
@@ -499,7 +499,7 @@ POST请求方法：api/deals
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, BTC_EUR, ... |
 
 POST请求方法：api/ticker
 
@@ -797,7 +797,7 @@ POST https://api.bibox.cc/v1/transfer
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
 | filter_type     | false  | integer |  充值记录筛选   |    0   |   0-全部，1-充值进行中，2-充值到账，3-充值失败       |
-| coin_symbol     | false  | string |  充值币种   |       |  ETH, ETH, ...        |
+| coin_symbol     | false  | string |  充值币种   |       |  ETH, BTC, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -880,7 +880,7 @@ POST https://api.bibox.cc/v1/transfer
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
 | filter_type     | false  | integer |  提现记录筛选   |       |   -2：审核不通过；-1: 用户撤销；0:待审核; 1:审核通过（待发币）;  2: 发币中； 3：发币完成       |
-| coin_symbol     | false  | string |  提现币种   |       |  ETH, ETH, ...        |
+| coin_symbol     | false  | string |  提现币种   |       |  ETH, BTC, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -965,7 +965,7 @@ POST https://api.bibox.cc/v1/transfer
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| coin_symbol     | false  | string |  币种   |       | ETH, ETH...  |
+| coin_symbol     | false  | string |  币种   |       | ETH, BTC...  |
 
 POST请求方法：transfer/coinConfig
 
@@ -1091,7 +1091,7 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
+| pair     | true  | string |  交易对   |       |   ETH_BTC, BTC_EUR, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_type     | true  | integer |  交易类型   |       |  2-限价单        |
 | order_side     | true  | integer |  交易方向   |       |  1-买，2-卖        |
@@ -1116,7 +1116,7 @@ POST请求方法：orderpending/trade
     "cmd": "orderpending/trade",
     "index": 12345,                  //随机数，批量时唯一标识某个cmd
     "body": {
-        "pair": "ETH_BTC",           //交易对, ETH_BTC, ETH_ETH, ...
+        "pair": "ETH_BTC",           //交易对, ETH_BTC, BTC_EUR, ...
         "account_type": 0,           //账户类型，0-币币账户
         "order_type": 2,             //交易类型，2-限价单
         "order_side": 1,             //交易方向，1-买，2-卖
@@ -1179,11 +1179,11 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, BTC_EUR, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
-| currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, BTC, ...        |
+| currency_symbol     | false  | string |  定价币种   |       |  CHF, EUR, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -1268,11 +1268,11 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, BTC_EUR, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
-| currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, BTC, ...        |
+| currency_symbol     | false  | string |  定价币种   |       |  BTC, EUR, ...        |
 | hide_cancel     | false  | integer |  隐藏已撤销订单   |       |  0-不隐藏，1-隐藏    |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
@@ -1508,11 +1508,11 @@ POST https://api.bibox.cc/v1/orderpending
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | false  | string |  交易对   |       |   ETH_BTC, ETH_BTC, ...       |
+| pair     | false  | string |  交易对   |       |   ETH_BTC, BTC_EUR, ...       |
 | account_type     | true  | integer |  账户类型   |       |  0-币币账户        |
 | order_side     | false  | integer |  交易方向   |       |  1-买，2-卖        |
-| coin_symbol     | false  | string |  交易币种   |       |  ETH, EOS, ...        |
-| currency_symbol     | false  | string |  定价币种   |       |  BTC, USDT, ...        |
+| coin_symbol     | false  | string |  交易币种   |       |  ETH, BTC, ...        |
+| currency_symbol     | false  | string |  定价币种   |       |  BTC, EUR, ...        |
 | page     | true  | integer |  第几页   |       |  从1开始    |
 | size     | true  | integer |  每页数量   |       |  1-50    |
 
@@ -1554,7 +1554,7 @@ POST请求方法：orderpending/orderHistoryList
         "order_side": 2,
         "page": 1,
         "size": 10,
-        "coin_symbol": "LTC",
+        "coin_symbol": "ETH",
         "currency_symbol": "BTC"
     }
 }

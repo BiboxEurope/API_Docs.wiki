@@ -77,7 +77,7 @@ sign: 使用系统分配给您的 api secret 签名(格式化后的)cmds的结�
                 },
                 {
                     "id":2,
-                    "pair":"ETH_BTC"
+                    "pair":"BTC_EUR"
                 }
             ]
         }
@@ -122,7 +122,7 @@ msg: 错误描述
                 },
                 {
                     "id":2,
-                    "pair":"ETH_BTC"
+                    "pair":"BTC_EUR"
                 }
             ]
         },

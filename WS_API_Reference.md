@@ -705,7 +705,7 @@ data.sign = sign;
              "id":159,
              "createdAt": 1512756997000,
              "account_type":0,                       //账户类型 0-普通账户
-             "coin_symbol":"LTC",                    //交易币种
+             "coin_symbol":"ETH",                    //交易币种
              "currency_symbol":"BTC",                //定价币种
              "order_side":2,                         //交易方向，1-买，2-卖
              "order_type":2,                         //订单类型，2-限价单
@@ -732,7 +732,7 @@ data.sign = sign;
              "id":"128345653242332",
              "createdAt": 1512756997000,
              "account_type":0,                           //账户类型 0-普通账户
-             "coin_symbol":"LTC",                        //交易币种
+             "coin_symbol":"ETH",                        //交易币种
              "currency_symbol":"BTC",                    //定价币种
              "order_side":2,                             //交易方向，1-买，2-卖
              "order_type":2,                             //订单类型，2-限价单
