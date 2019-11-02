@@ -119,7 +119,7 @@ POST请求方法：api/pairList
 
 | 参数名称        | 是否必须 | 类型   | 描述 | 默认值  | 取值范围 |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| pair     | true  | string | 交易对    |       | BIX_BTC, ETH_BTC, ... |
+| pair     | true  | string | 交易对    |       | ETH_BTC, ETH_BTC, ... |
 | period     | true  | string | k线周期    |       | '1min', '3min', '5min', '15min', '30min', '1hour', '2hour', '4hour', '6hour', '12hour', 'day', 'week' |
 | size     | false  | integer | 数量   |   1000    | 1-1000 |
 
