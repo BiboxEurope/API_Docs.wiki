@@ -5,7 +5,6 @@ Bibox REST API参数规范，支持批量请求，请务必认真阅读。
 ### header
 
 * API请求为了防止重放攻击，所有请求的header都必须带一个X-Ca-Nonce时间戳
-
 ```
 // node.js demo
 request.post({
