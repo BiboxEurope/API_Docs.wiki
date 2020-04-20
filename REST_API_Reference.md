@@ -575,11 +575,11 @@ POST请求方法：api/ticker
         "min_trade_amount": {//最小下单数量
             "default": "0.0001",//最小下单数量限制0.0001，超过0.0001的小数部分会自动舍弃，适用于所有交易对
         },
-        "min_trade_money": {
-            "BTC": "0.0002",
-            "EUR": "5",
-            "CHF": "5",
-            "GBP": "5",
+        "min_trade_money": {//最小下单金额(money = price * amount)
+            "BTC": "0.0002",//BTC交易区最小下单金额限制为0.0002
+            "EUR": "5",//EUR交易区最小下单金额限制为5
+            "CHF": "5",//CHF交易区最小下单金额限制为5
+            "GBP": "5",//GBP交易区最小下单金额限制为5
         }
     },
     "cmd": "tradeLimit"
